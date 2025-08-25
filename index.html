@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Naing Htoo Lwin">
+    <title>Interactive Robot: Bolt-E</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Meet Bolt-E</h1>
+    <div id="wrapper">
+        <canvas id="robot_canvas" width="500" height="500"></canvas>
+        <div id="output_area"></div>
+    </div>
+    <div id="controls">
+        <button id="power_button">Power On</button>
+        <button id="charge_button">Fully Charged</button>
+    </div>
+    <h2>Robot Manual</h2>
+    <ul>
+        <li>Use the "Power On" button to turn the robot on and off.</li>
+        <li>Use the "Charge" button to recharge the robot when it is powered down or the battery is low.</li>
+        <li>Click on the canvas to make the robot fire lasers.</li>
+        <li>Use the keyboard arrow keys (←, ↑, →, ↓) to move the robot 3 steps in different directions.</li>
+        <li>Click the robot to raise its arms.</li>
+    </ul>
+    <h2>Compatibility</h2>
+    <p>
+        This robot program is compatible with both desktop and mobile devices, ensuring responsive touch/click interactions.
+    </p>
+    <div id="copyright">
+        <p>&copy; Naing Htoo Lwin, 2025</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
