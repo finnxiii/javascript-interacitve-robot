@@ -3,7 +3,7 @@
 This project is part of the **COM1008 Web and Internet Technology** module at the **University of Sheffield**.
 An interactive web-based robot animation that responds to user input through various controls and interactions. This project demonstrates the use of HTML5 Canvas, JavaScript, and CSS to create an engaging interactive experience.
 
-## Features
+## ✨ Features
 
 ### Robot Controls
 - **Power Control**: Turn the robot on/off using the "Power On/Off" button
@@ -19,7 +19,7 @@ An interactive web-based robot animation that responds to user input through var
    - Each shot consumes battery power
 
 2. **Movement Control**
-   - Use arrow keys (←, ↑, →, ↓) to move the robot
+   - Use arrow keys <img height="24" alt="arrow keys" src="https://github.com/user-attachments/assets/d35d95c3-d595-4c89-854d-e02898cf842d" /> to move the robot
    - Robot moves 3 steps in the chosen direction
    - Animated arm and leg movement during walking
    - Each movement consumes battery power
@@ -29,7 +29,7 @@ An interactive web-based robot animation that responds to user input through var
    - Smooth transition for arm movement
    - Returns to original position automatically
 
-## Technical Details
+## 🛠️ Technical Details
 
 ### Technologies Used
 - HTML5 Canvas for rendering
@@ -41,17 +41,17 @@ An interactive web-based robot animation that responds to user input through var
 - Responsive design that adapts to different screen sizes
 - Touch/click interaction support
 
-## Setup and Usage
+## ⚙️ Setup and Usage
 
 1. Clone or download the repository
 2. Open `index.html` in a modern web browser
 3. No additional setup or dependencies required
 
-## File Structure
+## 📂 File Structure
 - `index.html` - Main HTML structure
 - `script.js` - JavaScript code for robot functionality
 - `style.css` - Styling and layout
 
-## Author
+## 👤 Author
 **Naing Htoo Lwin (2025)**
 University of Sheffield
